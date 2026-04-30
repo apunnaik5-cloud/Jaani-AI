@@ -1,0 +1,6 @@
+{
+  "name": "Sathi Live",
+  "description": "Smart, sassy, and real-time voice-to-voice AI companion.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["Real-time Voice AI", "Voice Interaction"]
+}
